@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Oráculo del Tarot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>El Oráculo del Tarot</h1>
+    <p class="subtitle" id="main-subtitle">El universo tiene un mensaje para ti. ¿Qué deseas consultar?</p>
+
+    <!-- PANTALLA 1: MENÚ DE TEMAS -->
+    <div id="menu-section">
+        <div class="topics-grid">
+            <button onclick="startReading('amor')">❤️ Amor y Relaciones</button>
+            <button onclick="startReading('trabajo')">💼 Trabajo y Dinero</button>
+            <button onclick="startReading('salud')">🌿 Salud y Bienestar</button>
+            <button onclick="startReading('general')">✨ Destino General</button>
+        </div>
+    </div>
+
+    <!-- PANTALLA 2: ZONA DE LECTURA (Oculta al inicio) -->
+    <div id="reading-section" style="display: none;">
+        <h2 id="reading-title" class="gold-text"></h2>
+        
+        <!-- Tablero de cartas -->
+        <div id="cards-board" class="cards-board"></div>
+
+        <!-- Resumen final -->
+        <div id="summary-box" class="summary-box" style="display: none;">
+            <h3>La Voz del Oráculo</h3>
+            <p id="summary-text"></p>
+            
+            <!-- Grupo de botones finales -->
+            <div class="final-buttons">
+                <button onclick="repeatReading()" class="secondary-btn">Hacer otra consulta del mismo tema</button>
+                <button onclick="resetApp()" class="secondary-btn">Volver al menú principal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
